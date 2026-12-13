@@ -1,0 +1,23 @@
+---
+title: "IC8-2: CITI Certification"
+author: "Daisy Hernandez"
+date: today
+format:
+  html:
+    toc: true 
+    number-sections: true
+    embed-resources: true
+---
+
+# Overview
+
+I completed the CITI Program training that Cal Poly Pomona's Institutional Review Board (IRB) requires for researchers who work with human subjects. I took the College of Business Administration module, which covers the CPP Introduction to Human Subjects 101 content along with guidance on collecting data online and in other countries. This training prepares me to collect and handle participant data responsibly for my Culminating Experience Project.
+
+# CITI Certificate
+
+![](DHernandez_citicertificate.png)
+
+## Project Links
+
+- **GitHub Repository:** [https://github.com/daisyxhernandez20-oss/IC8-2-CITI-Certification](https://github.com/daisyxhernandez20-oss/IC8-2-CITI-Certification)
+- **GitHub Pages:** [https://daisyxhernandez20-oss.github.io/IC8-2-CITI-Certification/](https://daisyxhernandez20-oss.github.io/IC8-2-CITI-Certification/)
